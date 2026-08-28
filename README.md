@@ -924,3 +924,4 @@ The standalone script accepts the same command-line options as `run_validation.p
 - Quick one-off tests without setting up the modular structure
 
 > **Note**: The standalone script is self-contained (~3500 lines) and does not require the `lib/` directory.
+# gpu_validation
